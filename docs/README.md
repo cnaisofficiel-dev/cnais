@@ -2,7 +2,7 @@
 
 ## Objectif Général
 
-Ce projet vise à créer un tunnel de vente complet, structuré, performant et visuellement inspiré par les tendances de la Fashion Week 2025 pour la plateforme **No Code AI School** de CNAIS. L'objectif est d'apporter une solution claire, crédible et innovante aux problèmes les plus fréquents rencontrés par les utilisateurs du no-code, en s'appuyant sur les expertises de Webinaire Agency et V4 Company.
+Ce projet vise à créer un tunnel de vente complet, structuré, performant et visuellement inspiré par les tendances de la Fashion Week 2025 pour la plateforme **No Code AI School** de CNAIS. L'objectif est d'apporter une solution claire, crédible et innovante aux problèmes les plus fréquents rencontrés par les utilisateurs du no-code, en s'appuyant sur les expertises de code de programation, no-code, marketing et Webinaire.
 
 ## No Code AI School : Proposition de Valeur
 
